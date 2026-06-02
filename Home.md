@@ -1,1 +1,6 @@
-Welcome to the alf.io wiki!
+# Bienvenido a la Wiki de alf.io
+
+## Planes de Pruebas
+
+- [[Plan de Pruebas Unitarias]]
+- [[Plan de Pruebas de Integración]]
