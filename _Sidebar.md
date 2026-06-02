@@ -8,7 +8,7 @@
 - [[2.1 Proyecto o Subprocesos de Prueba]]
 - [[2.2 Elementos de Prueba]]
 - [[2.3 Alcance de la Prueba]]
-- [[2.4 Supocisiones y Restricciones]]
+- [[2.4 Suposiciones y Restricciones]]
 
 ## [[3. Comunicación de las Pruebas]]
 
