@@ -12,4 +12,4 @@
 
 ## [[3. Comunicación de las Pruebas]]
 
-##[[4. Registro de Riesgos]]
+## [[4. Registro de Riesgos]]
