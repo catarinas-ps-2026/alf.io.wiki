@@ -14,6 +14,16 @@
 
 ## [[4. Registro de Riesgos]]
 
+## [[5. Metodología]]
+- [[5.2 Entregables de Prueba]]
+- [[5.3 Técnicas de diseño de Prueba]]
+- [[5.4 Criterio de Finalización y Prueba]]
+- [[5.5 Métricas]]
+- [[5.6 Requisitos del entorno de Pruebas]]
+
+## [[6. Estructura de Pruebas]]
+- [[6.1 Definición de la Estructura General de Pruebas]]
+
 ## [[7. Organización]]
 - [[7.1 Roles, Actividades y Responsabilidades]]
 
