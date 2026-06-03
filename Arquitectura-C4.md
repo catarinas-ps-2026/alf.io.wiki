@@ -6,7 +6,7 @@ El sistema **Alf.io** utiliza el modelo de arquitectura C4 para documentar su di
 
 El diagrama de contexto muestra a los usuarios principales y los sistemas externos con los que Alf.io interactúa.
 
-![Nivel 1 - Contexto](images/l1.png)
+<img src="images/l1.png" alt="Nivel 1 - Contexto" width="100%" />
 
 <details>
 <summary>Ver Código PlantUML</summary>
@@ -73,7 +73,7 @@ Lay_Right(b_servicios, b_wallets_site)
 
 El diagrama de contenedores muestra las aplicaciones y bases de datos principales que componen el sistema Alf.io.
 
-![Nivel 2 - Contenedores](images/l2.png)
+<img src="images/l2.png" alt="Nivel 2 - Contenedores" width="100%" />
 
 <details>
 <summary>Ver Código PlantUML</summary>
@@ -151,7 +151,7 @@ Rel_Down(awallet, backend, "Descarga pases PKPass", "HTTPS")
 
 El diagrama de componentes hace zoom en el backend (Spring Boot) mostrando sus controladores, gestores de negocio y adaptadores.
 
-<img src="images/l3.png" alt="Nivel 3 - Componentes" style="max-width: 100%; height: auto;" />
+<img src="images/l3.png" alt="Nivel 3 - Componentes" width="100%" />
 
 <details>
 <summary>Ver Código PlantUML</summary>
