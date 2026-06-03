@@ -8,5 +8,5 @@ La severidad se calcula como: **Probabilidad (1-5) * Impacto (1-5)**.
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | 1 | Desconocimiento profundo de Spring Boot | 4 | 4 | 16 | Revisión de código por pares. |
 | 2 | Plazo de entrega ajustado (10 de junio) | 5 | 4 | 20 | Priorización de los módulos críticos según su impacto en el negocio y estimado de 10 horas semanales de trabajo. |
-| 3 | Conflictos en la integración (merging) por alta velocidad de trabajo | 4 | 3 | 12 | Comunicación constante para evitar solapamientos. |
+| 3 | Conflictos en la integración (merging) por alta velocidad de trabajo | 4 | 3 | 12 | Uso estricto de ramas `category/task`, comunicación constante y validación automática en Pull Requests. |
 | 4 | Dificultades técnicas con las herramientas de automatización | 2 | 3 | 6 | Soporte técnico interno por parte de los encargados de estas herramientas. |
