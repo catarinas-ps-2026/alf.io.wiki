@@ -151,7 +151,7 @@ Rel_Down(awallet, backend, "Descarga pases PKPass", "HTTPS")
 
 El diagrama de componentes hace zoom en el backend (Spring Boot) mostrando sus controladores, gestores de negocio y adaptadores.
 
-<img src="images/l3.png" alt="Nivel 3 - Componentes" width="100%" />
+<a href="images/l3.png" target="_blank"><img src="images/l3.png" alt="Nivel 3 - Componentes" width="800" /></a>
 
 <details>
 <summary>Ver Código PlantUML</summary>
