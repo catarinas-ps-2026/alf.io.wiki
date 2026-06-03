@@ -2,9 +2,10 @@
 
 El cronograma con las actividades detalladas para el ciclo de pruebas del proyecto se gestiona y centraliza a través de la sección de **Roadmap** de GitHub del equipo **Catarinas**. Esta vista permite realizar un seguimiento dinámico del progreso, plazos y asignaciones durante las dos semanas planificadas, tal como se presenta en la **Figura 1** y la **Figura 2**.
 
-<img width="1579" height="880" alt="Fig 1. Cronograma de Actividades Parte-1" src="https://github.com/user-attachments/assets/0b237869-31f1-4ea4-ac04-a30e781c50e1" />
+<img width="1579" height="580" alt="Fig 1. Cronograma de Actividades Parte-1" src="https://github.com/user-attachments/assets/0b237869-31f1-4ea4-ac04-a30e781c50e1" />
 
-<img width="1744" height="761" alt="Fig 2. Cronograma de Actividades Parte-2"" src="https://github.com/user-attachments/assets/4cef6495-92b1-4fa2-bf44-0ec4f4832287" />
+
+<img width="1744" height="580" alt="Fig 2. Cronograma de Actividades Parte-2"" src="https://github.com/user-attachments/assets/4cef6495-92b1-4fa2-bf44-0ec4f4832287" />
 
 
 El plan de trabajo se organiza de forma secuencial en las siguientes etapas clave:
