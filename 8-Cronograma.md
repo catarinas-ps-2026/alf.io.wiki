@@ -7,7 +7,7 @@ El cronograma con las actividades detalladas para el ciclo de pruebas del proyec
 
 Fig 1. Cronograma de Actividades Parte-1
 
-<img width="1744" height="480" alt="Fig 2. Cronograma de Actividades Parte-2" src="https://github.com/user-attachments/assets/4cef6495-92b1-4fa2-bf44-0ec4f4832287" />
+<img width="1744" height="450" alt="Fig 2. Cronograma de Actividades Parte-2" src="https://github.com/user-attachments/assets/4cef6495-92b1-4fa2-bf44-0ec4f4832287" />
 
 Fig 2. Cronograma de Actividades Parte-2
 
