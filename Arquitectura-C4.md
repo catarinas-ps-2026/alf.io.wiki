@@ -74,7 +74,7 @@ Lay_Right(b_servicios, b_wallets_site)
 
 El diagrama de contenedores muestra las aplicaciones y bases de datos principales que componen el sistema Alf.io.
 
-<img src="images/l2.png" alt="Nivel 2 - Contenedores" width="100%" />
+<img src="images/l2.svg" alt="Nivel 2 - Contenedores" width="100%" />
 
 <details>
 <summary>Ver Código PlantUML</summary>
@@ -152,7 +152,7 @@ Rel_Down(awallet, backend, "Descarga pases PKPass", "HTTPS")
 
 El diagrama de componentes hace zoom en el backend (Spring Boot) mostrando sus controladores, gestores de negocio y adaptadores.
 
-<a href="images/l3.png" target="_blank"><img src="images/l3.png" alt="Nivel 3 - Componentes" width="800" /></a>
+<a href="images/l3.svg" target="_blank"><img src="images/l3.png" alt="Nivel 3 - Componentes" width="800" /></a>
 
 <details>
 <summary>Ver Código PlantUML</summary>
