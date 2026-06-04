@@ -55,7 +55,6 @@ Suposiciones:
 
 Restricciones:
 * Las pruebas unitarias deben ejecutarse en menos de 15 minutos por ciclo
-* Las pruebas de base de datos se limitarán a pruebas de integración (no unitarias)
 * Los mocks de servicios externos se utilizarán para evitar llamadas reales a APIs de pago
 * La cobertura mínima objetivo es del 85% para código nuevo
 
@@ -65,9 +64,7 @@ Restricciones:
 | :--- | :--- |
 | Docente a cargo | Aprobación de criterios de aceptación académicos, validación y aprobación del plan de pruebas, definición de escenarios de uso real, supervisión general del proyecto. |
 | Test Lead | Liderazgo y coordinación del equipo de pruebas, planificación de pruebas unitarias en sprints, supervisión de actividades de testing, comunicación con stakeholders, gestión de riesgos y escalaciones, aprobación de entregables de prueba, revisión de código. |
-| Test Analyst | Análisis de requisitos para pruebas, diseño y ejecución de casos de prueba unitaria, reporte y seguimiento de defectos, validación de criterios de aceptación, pruebas exploratorias. |
-| Test Architect | Definición de la arquitectura de pruebas, diseño de estrategias de testing unitario, selección de herramientas y frameworks (JUnit, Mockito, Jasmine, Karma), establecimiento de estándares y mejores prácticas, supervisión técnica del proceso. |
-| Test Design | Diseño detallado de casos de prueba, creación de datos de prueba y mocks, desarrollo de scripts de automatización, documentación técnica de pruebas, diseño de ambientes de testing. |
+| Desarrolladores | Implementación de funcionalidades necesarias, planificación eimplementación de casos de prueba, documentación del desarrollo de sus tareas, solicitud de revisiones al equipo de revisión. |
 
 ### 3. Comunicación de las Pruebas
 
@@ -101,9 +98,8 @@ Participantes del equipo:
 6. Quispe Condori, Álvaro Raúl (Desarrollador)
 7. Barrios Medina, Mathías Alonso (Desarrollador)
 
-**Comentarios:**
-
-Todos los acuerdos relevantes se documentan en la wiki del proyecto en GitHub. Se fomenta la comunicación asertiva y la colaboración proactiva. Los defectos se reportan como issues en GitHub con etiquetas de prioridad, y el estado de las pruebas se actualiza en GitHub Projects (columnas: Backlog, Ready, In Progress, In Review, Done). Se utiliza Scrum como metodología de trabajo, con sprints que incluyen planificación, revisión y retrospectiva.
+> [!IMPORTANT]
+> Todos los acuerdos relevantes se documentan en la wiki del proyecto en GitHub. Se fomenta la comunicación asertiva y la colaboración proactiva. Los defectos se reportan como issues en GitHub con etiquetas de prioridad, y el estado de las pruebas se actualiza en GitHub Projects (columnas: Backlog, Ready, In Progress, In Review, Done). Se utiliza Scrum como metodología de trabajo, con sprints que incluyen planificación, revisión y retrospectiva.
 
 ## m3
 - [[4 Registro de Riesgos]]
