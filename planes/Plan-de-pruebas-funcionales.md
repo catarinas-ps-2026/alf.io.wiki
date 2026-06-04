@@ -1,3 +1,4 @@
+# Plan de pruebas funcionales
 Se desarrolló el plan de pruebas contemplando el estándar ISTQB[^1]
 
 En el presente documento se detallan los siguientes aspectos generales y su

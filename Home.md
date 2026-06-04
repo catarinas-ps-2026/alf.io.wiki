@@ -11,6 +11,7 @@
 
 ## Planes de Pruebas
 
+- [[Plan de pruebas funcionales]]
 - [[Plan de Pruebas Unitarias]]
 - [[Plan de Pruebas de Integración]]
 
