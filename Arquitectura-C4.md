@@ -6,7 +6,7 @@ El sistema **Alf.io** utiliza el modelo de arquitectura C4 para documentar su di
 
 El diagrama de contexto muestra a los usuarios principales y los sistemas externos con los que Alf.io interactúa.
 
-<img src="images/l1.svg" alt="Nivel 1 - Contexto" width="500"/>
+<img src="images/l1.svg" alt="Nivel 1 - Contexto"/>
 
 
 <details>
